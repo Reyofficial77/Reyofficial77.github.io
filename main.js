@@ -47,7 +47,7 @@
   // Subtle parallax accents for hero and section headings.
   mm.add('(prefers-reduced-motion: no-preference)', () => {
     gsap.to('.hero-grid', {
-      yPercent: 10,
+      yPercent: 18,
       ease: 'none',
       scrollTrigger: {
         trigger: '.hero',
@@ -58,7 +58,7 @@
     });
 
     gsap.to('.hero-panel', {
-      y: -24,
+      y: -70,
       ease: 'none',
       scrollTrigger: {
         trigger: '.hero',
@@ -70,7 +70,7 @@
 
     gsap.utils.toArray('.section-head h2').forEach((heading) => {
       gsap.to(heading, {
-        y: -12,
+        y: -26,
         ease: 'none',
         scrollTrigger: {
           trigger: heading.closest('.section-head'),
@@ -83,7 +83,7 @@
   });
 
   // Pinned horizontal projects track on desktop; everything else keeps the vertical layout.
-  mm.add('(min-width: 1024px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)', () => {
+  mm.add('(min-width: 1024px) and (min-height: 560px) and (prefers-reduced-motion: no-preference)', () => {
     const section = document.querySelector('.projects');
     const pin = section.querySelector('.projects-pin');
     const track = section.querySelector('.projects-track');

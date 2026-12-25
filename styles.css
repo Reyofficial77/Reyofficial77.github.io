@@ -793,6 +793,57 @@ img {
   padding: 4px 0;
 }
 
+@media (max-height: 700px) {
+  .projects.is-pinned .projects-head {
+    margin-bottom: 12px;
+  }
+
+  .projects.is-pinned .kicker {
+    margin-bottom: 8px;
+  }
+
+  .projects.is-pinned .projects-head h2 {
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+  }
+
+  .projects.is-pinned .project-group {
+    gap: 10px;
+  }
+
+  .projects.is-pinned .card-media {
+    aspect-ratio: 16 / 7.5;
+  }
+
+  .projects.is-pinned .card-body {
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .projects.is-pinned .card-desc {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+}
+
+@media (max-height: 600px) {
+  .projects.is-pinned .projects-head {
+    margin-bottom: 10px;
+  }
+
+  .projects.is-pinned .project-group {
+    gap: 8px;
+  }
+
+  .projects.is-pinned .card-media {
+    aspect-ratio: 16 / 7.2;
+  }
+
+  .projects.is-pinned .card-body {
+    gap: 4px;
+    padding: 10px 12px;
+  }
+}
+
 /* Skills */
 .skills-grid {
   display: grid;
