@@ -57,7 +57,7 @@
       }
     });
 
-    gsap.to('.hero-panel', {
+    gsap.to('.hero-portrait', {
       y: -70,
       ease: 'none',
       scrollTrigger: {
@@ -68,12 +68,12 @@
       }
     });
 
-    gsap.utils.toArray('.section-head h2').forEach((heading) => {
-      gsap.to(heading, {
+    gsap.utils.toArray('.section-head .kicker, .section-head h2').forEach((el) => {
+      gsap.to(el, {
         y: -26,
         ease: 'none',
         scrollTrigger: {
-          trigger: heading.closest('.section-head'),
+          trigger: el.closest('.section-head'),
           start: 'top bottom',
           end: 'top 45%',
           scrub: true
